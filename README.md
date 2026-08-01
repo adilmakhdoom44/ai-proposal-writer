@@ -2,6 +2,8 @@
 
 **Paste a freelance job post, pick a tone, add your skills — get a tailored, client-ready proposal draft in seconds.**
 
+**🔗 Live demo: [ai-proposal-writer-three.vercel.app](https://ai-proposal-writer-three.vercel.app)**
+
 Built as a portfolio project demonstrating clean Next.js App Router architecture, React UI patterns, and pragmatic AI integration with the Claude API.
 
 ![Screenshot](docs/screenshot.png)
